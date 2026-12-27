@@ -310,3 +310,6 @@ html[dir="rtl"] .avvisi-grid,html[dir="rtl"] .avvisi-form fieldset{direction:rtl
 .storia-check{border:1px solid var(--line);border-radius:12px;padding:12px;margin:14px 0}
 .storia-check label{font-weight:500}
 html[dir="rtl"] .storia-form label,html[dir="rtl"] .storia-tema{text-align:right}
+/* ConcorsoCare icon 20261227-icon1 */
+.logo-icon{width:40px;height:40px;flex:0 0 40px;border-radius:22%;object-fit:cover;display:block}
+@media(max-width:640px){.logo-icon{width:36px;height:36px;flex-basis:36px}}
