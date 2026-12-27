@@ -17,7 +17,7 @@
  *        getLanguage, selfCheck, STORAGE_KEY }
  */
 (function () {
-  'use strict';
+  'use strict'; /* resetHorizontalScroll RTL 2026-12-27e */
 
   var STORAGE_KEY = 'concorsocare-lang';
   var DEFAULT_LANG = 'it';
@@ -1549,7 +1549,8 @@
       '#cc-i18n-banner{background:#fff4d6;color:#5b4300;border-bottom:1px solid #ecd28a;' +
       'padding:10px 16px;text-align:center;font-size:.95rem;font-weight:600}' +
       '#cc-i18n-banner[hidden]{display:none}' +
-      'html[dir="rtl"] nav.main{margin-left:0;margin-right:auto}' +
+      'html[dir="rtl"] nav.main{margin-left:0;margin-right:0}' +
+      'html,body{overflow-x:hidden;overflow-x:clip;max-width:100%}' +
       'html[dir="rtl"] #cc-i18n-banner{text-align:center}';
     document.head.appendChild(style);
   }
@@ -1664,6 +1665,11 @@
       } catch (e) { /* CustomEvent non disponibile: nessun problema */ }
     }
 
+    if (typeof window !== 'undefined') {
+      try { window.scrollTo({ left: 0, top: window.scrollY || 0, behavior: 'auto' }); } catch (e) { try { window.scrollTo(0, window.scrollY || 0); } catch (e2) {} }
+      if (document.documentElement) document.documentElement.scrollLeft = 0;
+      if (document.body) document.body.scrollLeft = 0;
+    }
     saveLang(code);
     return code;
   }

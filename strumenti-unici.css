@@ -182,3 +182,6 @@
   body.cc-stampa-piano a{color:#000;text-decoration:none}
   .cc-toast{display:none!important}
 }
+
+/* RTL sicuro strumenti 2026-12-27e */
+.cc-passo{padding-left:16px;padding-inline-start:58px}.cc-passo::before{left:auto;inset-inline-start:14px}.cc-toast{left:auto;inset-inline-start:50%;transform:translateX(-50%)}html[dir="rtl"] .cc-toast{transform:translateX(50%)}
