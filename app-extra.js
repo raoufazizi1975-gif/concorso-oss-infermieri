@@ -138,9 +138,7 @@ if($("stat-aperti"))$("stat-aperti").textContent=apertiFuturi().length;
    Solo concorsi futuri e solo quelli dei filtri correnti; DTSTAMP, UID
    stabile e univoco, testo escapato secondo RFC 5545, righe ripiegate,
    promemoria 3 giorni e 1 giorno prima. */
-var icsBtn=$("aperti-ics");
-if(icsBtn){
-  icsBtn.textContent="Scarica scadenze filtrate (.ics)";
+Array.prototype.forEach.call(document.querySelectorAll("#aperti-ics,#aperti-ics-2"),function(icsBtn){
   icsBtn.addEventListener("click",function(){
     var items=apertiFiltrati();
     if(!items.length){
@@ -212,7 +210,7 @@ if(icsBtn){
     document.body.appendChild(a);a.click();a.remove();
     setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
   });
-}
+});
 
 /* --- Calcolatore stipendio indicativo ---
    Non più "74-80% del lordo" a spanne: modello trasparente su base annua

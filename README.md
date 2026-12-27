@@ -24,6 +24,7 @@ Sito statico (HTML/CSS/JS vanilla, nessun build step) di preparazione ai concors
 - Domande: aggiungi oggetti ai file `data-domande-*.js` nel formato
   `{materia:"...", domanda:"...", opzioni:["...","...","...","..."], corretta:0, spiegazione:"..."}`
   (`corretta` è l'indice 0-3 dell'opzione giusta). I contatori in home si aggiornano da soli.
+- Banca domande generale al 27/12/2026: **113 OSS + 110 Infermieri = 223 domande** con spiegazione; con le 63 domande da concorsi veri il totale in home è **286**. Aggiornare i conteggi statici (home, pagine quiz/SEO, chi-siamo) quando la banca cambia.
 - Lezioni: aggiungi oggetti a `data-lezioni.js` con `{percorso:"OSS"|"Infermieri", titolo:"...", testo:"<p>...</p>"}`.
 - Dopo ogni modifica: `node --check` sui file JS modificati e prova locale con `python3 -m http.server` nella cartella.
 
@@ -140,3 +141,9 @@ I professionisti arrivano gratis per concorsi aperti con scadenze, quiz, domande
 - Fonti: Ministero Lavoro Albo agenzie; Normattiva D.Lgs 276/2003 artt. 6/11/18 e L.42/1999; FNOPI deontologia; INPS autonomi occasionali; Garante Privacy art. 9 GDPR. URL complete nella ricerca legale riportata al coordinatore il 27/12/2026.
 
 - Hero: immagine generata con intelligenza artificiale a scopo illustrativo (equipe in reparto ospedaliero italiano).
+
+## Avvisi scadenza email — pronti ma NON attivi (27 dicembre 2026, punto 4)
+- In home, sezione Concorsi aperti: blocco «Non perdere una scadenza» con card calendario .ics già attivo (secondo pulsante, stessa logica filtrata, promemoria 3 giorni/1 giorno) e card «Avvisi scadenza via email: in arrivo» con form completamente DISABILITATO (fieldset/input/pulsante disabled, nessuna action, nessun name): non raccoglie e non invia nulla. Stesso blocco onesto, senza form, in `concorsi-aperti.html` con link all'elenco home per il .ics. Privacy aggiornata per dichiarare il form disabilitato.
+- Nuove etichette tradotte in 9 lingue in `i18n.js` (146 chiavi complete, RTL arabo/urdu verificato con jsdom); anche la card hub Concorsi aperti ora cita il calendario .ics. Corretto il pulsante .ics: il testo non viene più sovrascritto in italiano da `app-extra.js`, quindi resta tradotto.
+- Confronto provider (dicembre 2026) e bozza consenso/informativa privacy con placeholder in `~/workspace/proactivity/avvisi-email-consenso-privacy-bozza-2026-12-27.txt`. Raccomandazione: MailerLite gratis per partire (250 iscritti, 2.500 email/mese, double opt-in di default, dati UE, segmenti OSS/Infermieri gratis); alternative Brevo/Buttondown, Mailchimp sconsigliato. Nessun account creato, nessuna spesa.
+- BLOCCATO dal punto 2 (rinviato da Azizi): identità titolare, indirizzo postale, email del sito e PEC vera. Senza questi niente account provider, niente form vero, niente raccolta email. All'attivazione: SPF/DKIM/DMARC sul dominio mittente (la PEC non è il mittente newsletter), informativa pubblicata prima del form, tracking aperture/clic spento, test iscrizione→conferma→disiscrizione.

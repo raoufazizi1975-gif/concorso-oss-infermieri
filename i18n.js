@@ -74,6 +74,16 @@
       btnStartSim: "Inizia la simulazione",
       btnPractice: "Esercitati con i filtri",
       btnDeadlines: "Scarica scadenze (.ics)",
+      hubOpenSub: "Scadenze, calendario .ics e bando ufficiale",
+      alertsTitle: "Non perdere una scadenza",
+      alertsIcsTitle: "Calendario scadenze (.ics): già attivo",
+      alertsIcsText: "Scarica le scadenze dei concorsi filtrati qui sopra nel calendario del telefono: promemoria 3 giorni e 1 giorno prima. Nessun dato raccolto.",
+      btnDeadlinesFiltered: "Scarica scadenze filtrate (.ics)",
+      alertsEmailTitle: "Avvisi scadenza via email: in arrivo",
+      alertsEmailText: "Stiamo preparando gli avvisi email sulle nuove scadenze. Il servizio non è ancora attivo: non raccogliamo indirizzi email e questo modulo non invia nulla.",
+      alertsEmailLabel: "Indirizzo email (non attivo)",
+      alertsEmailBtn: "Avvisami (non attivo)",
+      alertsEmailNote: "Quando sarà attivo, chiederemo il consenso e una conferma via email (double opt-in), con disiscrizione in ogni messaggio.",
       filterProfile: "Profilo",
       filterCategory: "Categoria",
       filterAllM: "Tutti",
@@ -171,7 +181,8 @@
       footerReal: "Concorsi veri",
       footerRsa: "Lavorare in RSA",
       footerNurseAbroad: "Infermiere dall'estero",
-      skipLink: "Vai ai concorsi aperti"
+      skipLink: "Vai ai concorsi aperti",
+      servHonestTitle: "Servizi a domicilio: sezione in preparazione, non ancora attiva."
     },
     en: {
       navOpen: "Open competitions",
@@ -212,6 +223,16 @@
       btnStartSim: "Start the simulation",
       btnPractice: "Practise with the filters",
       btnDeadlines: "Download deadlines (.ics)",
+      hubOpenSub: "Deadlines, .ics calendar and official notice",
+      alertsTitle: "Never miss a deadline",
+      alertsIcsTitle: "Deadline calendar (.ics): already active",
+      alertsIcsText: "Download the deadlines of the competitions filtered above into your phone calendar: reminders 3 days and 1 day before. No data collected.",
+      btnDeadlinesFiltered: "Download filtered deadlines (.ics)",
+      alertsEmailTitle: "Deadline alerts by email: coming soon",
+      alertsEmailText: "We are preparing email alerts about new deadlines. The service is not active yet: we do not collect email addresses and this form sends nothing.",
+      alertsEmailLabel: "Email address (not active)",
+      alertsEmailBtn: "Notify me (not active)",
+      alertsEmailNote: "When it is active, we will ask for consent and an email confirmation (double opt-in), with an unsubscribe link in every message.",
       filterProfile: "Profile",
       filterCategory: "Category",
       filterAllM: "All",
@@ -309,7 +330,8 @@
       footerReal: "Real competitions",
       footerRsa: "Working in care homes",
       footerNurseAbroad: "Nurse from abroad",
-      skipLink: "Go to open competitions"
+      skipLink: "Go to open competitions",
+      servHonestTitle: "Home care services: section in preparation, not yet active."
     },
     fr: {
       navOpen: "Concours ouverts",
@@ -350,6 +372,16 @@
       btnStartSim: "Commencer la simulation",
       btnPractice: "S'entraîner avec les filtres",
       btnDeadlines: "Télécharger les échéances (.ics)",
+      hubOpenSub: "Échéances, calendrier .ics et avis officiel",
+      alertsTitle: "Ne manquez aucune échéance",
+      alertsIcsTitle: "Calendrier des échéances (.ics) : déjà actif",
+      alertsIcsText: "Téléchargez les échéances des concours filtrés ci-dessus dans le calendrier de votre téléphone : rappels 3 jours et 1 jour avant. Aucune donnée collectée.",
+      btnDeadlinesFiltered: "Télécharger les échéances filtrées (.ics)",
+      alertsEmailTitle: "Alertes d'échéance par e-mail : bientôt disponible",
+      alertsEmailText: "Nous préparons les alertes par e-mail sur les nouvelles échéances. Le service n'est pas encore actif : nous ne collectons pas d'adresses e-mail et ce formulaire n'envoie rien.",
+      alertsEmailLabel: "Adresse e-mail (non actif)",
+      alertsEmailBtn: "Prévenez-moi (non actif)",
+      alertsEmailNote: "Quand il sera actif, nous demanderons le consentement et une confirmation par e-mail (double opt-in), avec un lien de désinscription dans chaque message.",
       filterProfile: "Profil",
       filterCategory: "Catégorie",
       filterAllM: "Tous",
@@ -447,7 +479,8 @@
       footerReal: "Concours réels",
       footerRsa: "Travailler en maison de retraite",
       footerNurseAbroad: "Infirmier de l'étranger",
-      skipLink: "Aller aux concours ouverts"
+      skipLink: "Aller aux concours ouverts",
+      servHonestTitle: "Services à domicile : section en préparation, pas encore active."
     },
     ro: {
       navOpen: "Concursuri deschise",
@@ -488,6 +521,16 @@
       btnStartSim: "Începe simularea",
       btnPractice: "Exersează cu filtrele",
       btnDeadlines: "Descarcă termenele (.ics)",
+      hubOpenSub: "Termene, calendar .ics și anunț oficial",
+      alertsTitle: "Nu rata niciun termen",
+      alertsIcsTitle: "Calendarul termenelor (.ics): deja activ",
+      alertsIcsText: "Descarcă termenele concursurilor filtrate mai sus în calendarul telefonului: mementouri cu 3 zile și 1 zi înainte. Nu colectăm date.",
+      btnDeadlinesFiltered: "Descarcă termenele filtrate (.ics)",
+      alertsEmailTitle: "Alerte de termen prin e-mail: în curând",
+      alertsEmailText: "Pregătim alertele prin e-mail despre noile termene. Serviciul nu este încă activ: nu colectăm adrese de e-mail, iar acest formular nu trimite nimic.",
+      alertsEmailLabel: "Adresă de e-mail (inactiv)",
+      alertsEmailBtn: "Anunță-mă (inactiv)",
+      alertsEmailNote: "Când va fi activ, vom cere consimțământul și o confirmare prin e-mail (double opt-in), cu link de dezabonare în fiecare mesaj.",
       filterProfile: "Profil",
       filterCategory: "Categorie",
       filterAllM: "Toți",
@@ -585,7 +628,8 @@
       footerReal: "Concursuri reale",
       footerRsa: "Lucrul în cămine",
       footerNurseAbroad: "Asistent medical din străinătate",
-      skipLink: "Mergi la concursurile deschise"
+      skipLink: "Mergi la concursurile deschise",
+      servHonestTitle: "Servicii la domiciliu: secțiune în pregătire, încă neactivă."
     },
     sq: {
       navOpen: "Konkurse të hapura",
@@ -626,6 +670,16 @@
       btnStartSim: "Fillo simulimin",
       btnPractice: "Ushtrohu me filtrat",
       btnDeadlines: "Shkarko afatet (.ics)",
+      hubOpenSub: "Afate, kalendari .ics dhe njoftimi zyrtar",
+      alertsTitle: "Mos humb asnjë afat",
+      alertsIcsTitle: "Kalendari i afateve (.ics): tashmë aktiv",
+      alertsIcsText: "Shkarko afatet e konkurseve të filtruara më sipër në kalendarin e telefonit: kujtesa 3 ditë dhe 1 ditë përpara. Nuk mbledhim të dhëna.",
+      btnDeadlinesFiltered: "Shkarko afatet e filtruara (.ics)",
+      alertsEmailTitle: "Njoftime për afatet me email: së shpejti",
+      alertsEmailText: "Po përgatisim njoftimet me email për afatet e reja. Shërbimi nuk është ende aktiv: nuk mbledhim adresa emaili dhe ky formular nuk dërgon asgjë.",
+      alertsEmailLabel: "Adresa e emailit (jo aktive)",
+      alertsEmailBtn: "Më njofto (jo aktive)",
+      alertsEmailNote: "Kur të jetë aktiv, do të kërkojmë pëlqimin dhe një konfirmim me email (double opt-in), me lidhje çregjistrimi në çdo mesazh.",
       filterProfile: "Profili",
       filterCategory: "Kategoria",
       filterAllM: "Të gjithë",
@@ -723,7 +777,8 @@
       footerReal: "Konkurse reale",
       footerRsa: "Puna në shtëpi kujdesi",
       footerNurseAbroad: "Infermier nga jashtë",
-      skipLink: "Shko te konkurset e hapura"
+      skipLink: "Shko te konkurset e hapura",
+      servHonestTitle: "Shërbime në shtëpi: seksion në përgatitje, ende jo aktiv."
     },
     ar: {
       navOpen: "مسابقات التوظيف المفتوحة",
@@ -764,6 +819,16 @@
       btnStartSim: "ابدأ المحاكاة",
       btnPractice: "تدرّب باستخدام الفلاتر",
       btnDeadlines: "تنزيل المواعيد النهائية (.ics)",
+      hubOpenSub: "المواعيد النهائية وتقويم .ics والإعلان الرسمي",
+      alertsTitle: "لا تفوّت أي موعد نهائي",
+      alertsIcsTitle: "تقويم المواعيد النهائية (.ics): مفعّل بالفعل",
+      alertsIcsText: "نزّل المواعيد النهائية للمسابقات المصفاة أعلاه في تقويم هاتفك: تذكير قبل 3 أيام وقبل يوم واحد. لا نجمع أي بيانات.",
+      btnDeadlinesFiltered: "تنزيل المواعيد النهائية المصفاة (.ics)",
+      alertsEmailTitle: "تنبيهات المواعيد النهائية بالبريد الإلكتروني: قريبًا",
+      alertsEmailText: "نجهّز تنبيهات البريد الإلكتروني بشأن المواعيد النهائية الجديدة. الخدمة غير مفعّلة بعد: لا نجمع عناوين البريد الإلكتروني وهذا النموذج لا يرسل شيئًا.",
+      alertsEmailLabel: "عنوان البريد الإلكتروني (غير مفعّل)",
+      alertsEmailBtn: "أعلمني (غير مفعّل)",
+      alertsEmailNote: "عند تفعيلها، سنطلب الموافقة وتأكيدًا بالبريد الإلكتروني (double opt-in)، مع رابط إلغاء الاشتراك في كل رسالة.",
       filterProfile: "الفئة المهنية",
       filterCategory: "الفئة",
       filterAllM: "الكل",
@@ -861,7 +926,8 @@
       footerReal: "مسابقات حقيقية",
       footerRsa: "العمل في دور الرعاية",
       footerNurseAbroad: "ممرض من الخارج",
-      skipLink: "اذهب إلى المسابقات المفتوحة"
+      skipLink: "اذهب إلى المسابقات المفتوحة",
+      servHonestTitle: "خدمات الرعاية المنزلية: القسم قيد الإعداد، غير مفعّل بعد."
     },
     es: {
       navOpen: "Concursos abiertos",
@@ -902,6 +968,16 @@
       btnStartSim: "Iniciar la simulación",
       btnPractice: "Practica con los filtros",
       btnDeadlines: "Descargar plazos (.ics)",
+      hubOpenSub: "Plazos, calendario .ics y convocatoria oficial",
+      alertsTitle: "No pierdas ningún plazo",
+      alertsIcsTitle: "Calendario de plazos (.ics): ya activo",
+      alertsIcsText: "Descarga los plazos de los concursos filtrados arriba en el calendario de tu teléfono: recordatorios 3 días y 1 día antes. No recogemos datos.",
+      btnDeadlinesFiltered: "Descargar plazos filtrados (.ics)",
+      alertsEmailTitle: "Avisos de plazos por correo: próximamente",
+      alertsEmailText: "Estamos preparando los avisos por correo sobre los nuevos plazos. El servicio aún no está activo: no recogemos direcciones de correo y este formulario no envía nada.",
+      alertsEmailLabel: "Dirección de correo (no activo)",
+      alertsEmailBtn: "Avísame (no activo)",
+      alertsEmailNote: "Cuando esté activo, pediremos el consentimiento y una confirmación por correo (double opt-in), con enlace para darse de baja en cada mensaje.",
       filterProfile: "Perfil",
       filterCategory: "Categoría",
       filterAllM: "Todos",
@@ -999,7 +1075,8 @@
       footerReal: "Concursos reales",
       footerRsa: "Trabajar en residencias",
       footerNurseAbroad: "Enfermero del extranjero",
-      skipLink: "Ir a concursos abiertos"
+      skipLink: "Ir a concursos abiertos",
+      servHonestTitle: "Servicios a domicilio: sección en preparación, aún no activa."
     },
     uk: {
       navOpen: "Відкриті конкурси",
@@ -1040,6 +1117,16 @@
       btnStartSim: "Почати симуляцію",
       btnPractice: "Тренуйся з фільтрами",
       btnDeadlines: "Завантажити терміни (.ics)",
+      hubOpenSub: "Строки, календар .ics та офіційне оголошення",
+      alertsTitle: "Не пропустіть жодного строку",
+      alertsIcsTitle: "Календар строків (.ics): уже активний",
+      alertsIcsText: "Завантажте строки відфільтрованих вище конкурсів у календар телефону: нагадування за 3 дні та за 1 день. Ми не збираємо дані.",
+      btnDeadlinesFiltered: "Завантажити відфільтровані строки (.ics)",
+      alertsEmailTitle: "Сповіщення про строки електронною поштою: незабаром",
+      alertsEmailText: "Ми готуємо сповіщення електронною поштою про нові строки. Сервіс ще не активний: ми не збираємо адреси електронної пошти, і ця форма нічого не надсилає.",
+      alertsEmailLabel: "Адреса електронної пошти (неактивно)",
+      alertsEmailBtn: "Сповістити мене (неактивно)",
+      alertsEmailNote: "Коли сервіс стане активним, ми попросимо згоду та підтвердження електронною поштою (double opt-in), з посиланням для відписки в кожному повідомленні.",
       filterProfile: "Профіль",
       filterCategory: "Категорія",
       filterAllM: "Усі",
@@ -1137,7 +1224,8 @@
       footerReal: "Справжні конкурси",
       footerRsa: "Робота в будинках догляду",
       footerNurseAbroad: "Медсестра з-за кордону",
-      skipLink: "Перейти до відкритих конкурсів"
+      skipLink: "Перейти до відкритих конкурсів",
+      servHonestTitle: "Послуги вдома: розділ готується, ще не активний."
     },
     ur: {
       navOpen: "کھلے بھرتی مقابلے",
@@ -1178,6 +1266,16 @@
       btnStartSim: "آزمائشی امتحان شروع کریں",
       btnPractice: "فلٹرز کے ساتھ مشق کریں",
       btnDeadlines: "آخری تاریخیں ڈاؤن لوڈ کریں (.ics)",
+      hubOpenSub: "آخری تاریخیں، .ics کیلنڈر اور سرکاری اعلان",
+      alertsTitle: "کوئی آخری تاریخ نہ چھوڑیں",
+      alertsIcsTitle: "آخری تاریخوں کا کیلنڈر (.ics): پہلے سے فعال ہے",
+      alertsIcsText: "اوپر فلٹر کیے گئے مقابلوں کی آخری تاریخیں اپنے فون کے کیلنڈر میں ڈاؤن لوڈ کریں: 3 دن اور 1 دن پہلے یاد دہانی۔ ہم کوئی ڈیٹا جمع نہیں کرتے۔",
+      btnDeadlinesFiltered: "فلٹر کی گئی آخری تاریخیں ڈاؤن لوڈ کریں (.ics)",
+      alertsEmailTitle: "ای میل کے ذریعے آخری تاریخ کی اطلاعات: جلد آ رہی ہیں",
+      alertsEmailText: "ہم نئی آخری تاریخوں کے بارے میں ای میل اطلاعات تیار کر رہے ہیں۔ سروس ابھی فعال نہیں ہے: ہم ای میل پتے جمع نہیں کرتے اور یہ فارم کچھ نہیں بھیجتا۔",
+      alertsEmailLabel: "ای میل پتہ (فعال نہیں)",
+      alertsEmailBtn: "مجھے اطلاع دیں (فعال نہیں)",
+      alertsEmailNote: "جب یہ فعال ہوگی تو ہم رضامندی اور ای میل کی تصدیق (double opt-in) مانگیں گے، ہر پیغام میں رکنیت ختم کرنے کا لنک ہوگا۔",
       filterProfile: "پروفائل",
       filterCategory: "زمرہ",
       filterAllM: "تمام",
@@ -1275,7 +1373,8 @@
       footerReal: "اصل مقابلے",
       footerRsa: "نگہداشت گھر میں کام",
       footerNurseAbroad: "بیرون ملک سے نرس",
-      skipLink: "کھلے مقابلوں پر جائیں"
+      skipLink: "کھلے مقابلوں پر جائیں",
+      servHonestTitle: "گھر پر خدمات: سیکشن تیاری میں ہے، ابھی فعال نہیں۔"
     }
   };
 
@@ -1413,7 +1512,18 @@
     "Lavorare in RSA": "footerRsa",
     "Infermiere dall'estero": "footerNurseAbroad",
     "Vai ai concorsi aperti": "skipLink",
-    "Concorsi, quiz gratuiti e il ponte tra famiglie e professionisti sanitari. Tocca una card e vai dritto a quello che ti serve.": "heroSub"
+    "Concorsi, quiz gratuiti e il ponte tra famiglie e professionisti sanitari. Tocca una card e vai dritto a quello che ti serve.": "heroSub",
+    "Scadenze, calendario .ics e bando ufficiale": "hubOpenSub",
+    "Non perdere una scadenza": "alertsTitle",
+    "Calendario scadenze (.ics): già attivo": "alertsIcsTitle",
+    "Scarica le scadenze dei concorsi filtrati qui sopra nel calendario del telefono: promemoria 3 giorni e 1 giorno prima. Nessun dato raccolto.": "alertsIcsText",
+    "Scarica scadenze filtrate (.ics)": "btnDeadlinesFiltered",
+    "Avvisi scadenza via email: in arrivo": "alertsEmailTitle",
+    "Stiamo preparando gli avvisi email sulle nuove scadenze. Il servizio non è ancora attivo: non raccogliamo indirizzi email e questo modulo non invia nulla.": "alertsEmailText",
+    "Indirizzo email (non attivo)": "alertsEmailLabel",
+    "Avvisami (non attivo)": "alertsEmailBtn",
+    "Quando sarà attivo, chiederemo il consenso e una conferma via email (double opt-in), con disiscrizione in ogni messaggio.": "alertsEmailNote",
+    "Servizi a domicilio: sezione in preparazione, non ancora attiva.": "servHonestTitle"
   };
 
   /* ---------- autocontrollo chiavi ---------- */
