@@ -139,6 +139,10 @@ details.lesson ul,details.lesson ol{margin:6px 0 12px;padding-left:22px}
 .book-oss{background:linear-gradient(135deg,#065a60,#0a4d8c)}
 .book-inf{background:linear-gradient(135deg,#c2410c,#8a5a00)}
 .book-rsa{background:linear-gradient(135deg,#5b4a8a,#065a60)}
+.book-cover-link{display:block;text-decoration:none}
+.book-cover-img{display:block;width:min(100%,260px);height:auto;aspect-ratio:520/673;object-fit:cover;margin:0 auto 14px;border-radius:10px;border:1px solid var(--line);box-shadow:0 8px 22px rgba(6,42,52,.16);background:#fff}
+@media(max-width:640px){.book-cover-img{width:min(72vw,240px)}}
+
 @media(max-width:820px){table.dati{display:block;overflow-x:auto}.step{padding-left:58px}}
 
 /* --- Home compatta 2026-12-27: card, foto, mostra tutti, problematiche --- */
