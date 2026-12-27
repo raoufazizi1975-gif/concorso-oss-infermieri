@@ -1,0 +1,184 @@
+/* ============================================================
+   ConcorsoCare — Strumenti unici (strumenti-unici.css)
+   Stili SOLO per la sezione #strumenti-unici iniettata da
+   strumenti-unici.js. Tutte le classi sono prefissate cc- per
+   non entrare in conflitto con style.css.
+   Palette coerente con il sito: teal #065a60, blu #0a4d8c,
+   ambra #f4b942, corallo #c2410c, inchiostro #06333d.
+   ============================================================ */
+
+/* Filtro corsi (compact.js): classe separata dal limite "Mostra tutti"
+   (.compact-hidden in style.css), così filtro e limite non si pestano. */
+.compact-filter-hidden{display:none!important}
+.cc-sezione{scroll-margin-top:118px}
+.cc-sezione .cc-h2{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cc-icon{display:inline-flex;flex:0 0 auto;align-items:center;justify-content:center;width:1.9em;height:1.9em;border-radius:30%;background:#065a60;color:#fff}
+.cc-icon svg{width:1.15em;height:1.15em}
+.cc-icon-ambra{background:#f4b942;color:#04303a}
+.cc-icon-corallo{background:#fde8dd;color:#b03a0e}
+.cc-icon-blu{background:#e3edf7;color:#0a4d8c}
+.cc-icon-teal{background:#d9efee;color:#065a60}
+.cc-t-teal{color:#065a60}
+.cc-t-blu{color:#0a4d8c}
+.cc-t-corallo{color:#c2410c}
+.cc-t-ambra{color:#8a5a00}
+.cc-lead{color:#2c4a57;font-size:1.06rem;max-width:760px}
+.cc-privacy{display:flex;gap:10px;align-items:flex-start;background:#eef6f5;border:1px solid #bcdcd8;border-radius:14px;padding:12px 16px;margin:14px 0;max-width:760px}
+.cc-privacy .cc-icon{width:1.6em;height:1.6em;margin-top:2px}
+.cc-privacy p{margin:0}
+
+/* --- Indice rapido a pillole --- */
+.cc-chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 22px;padding:0;list-style:none}
+.cc-chips li{margin:0}
+.cc-chip{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:9px 15px;border-radius:999px;background:#fff;border:2px solid #c9d9de;color:#06333d;font-weight:700;text-decoration:none;font-size:.95rem}
+.cc-chip:hover{border-color:#065a60}
+.cc-chip svg{width:1.05em;height:1.05em;flex:0 0 auto}
+.cc-chip-teal{color:#065a60}.cc-chip-blu{color:#0a4d8c}
+.cc-chip-corallo{color:#b03a0e}.cc-chip-ambra{color:#8a5a00}
+
+/* --- Schede --- */
+.cc-grid{display:grid;grid-template-columns:1fr;gap:18px}
+.cc-card{background:#fff;border:1px solid #c9d9de;border-top:6px solid #065a60;border-radius:20px;padding:22px;box-shadow:0 6px 20px rgba(6,51,61,.08);scroll-margin-top:118px;min-width:0}
+.cc-card-blu{border-top-color:#0a4d8c}
+.cc-card-corallo{border-top-color:#c2410c}
+.cc-card-ambra{border-top-color:#f4b942}
+.cc-card-viola{border-top-color:#5b4a8a}
+.cc-h3{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:0;color:#06333d}
+.cc-card p{margin:.55em 0}
+.cc-small{font-size:.9rem;color:#33505c}
+.cc-avviso{background:#fff8e6;border:1px solid #f4b942;border-radius:14px;padding:13px 16px;margin:14px 0}
+.cc-avviso strong{color:#8a5a00}
+.cc-vuoto{background:#eef4f6;border:1px dashed #9db8c0;border-radius:14px;padding:16px;margin:12px 0}
+.cc-vuoto p:first-child{margin-top:0}
+.cc-stato{min-height:1.4em;font-weight:600;color:#065a60}
+
+/* --- Moduli e pulsanti --- */
+.cc-form{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:16px 0}
+.cc-campo{display:flex;flex-direction:column;gap:4px;flex:1 1 170px;min-width:0}
+.cc-campo-largo{flex:2 1 260px}
+.cc-label{font-weight:700;color:#06333d}
+.cc-input,.cc-select,.cc-textarea{width:100%;padding:11px;border:1px solid #9db8c0;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff;color:#102a33;min-height:48px}
+.cc-textarea{min-height:76px;resize:vertical}
+.cc-input:focus,.cc-select:focus,.cc-textarea:focus{outline:3px solid #f4b942;outline-offset:1px;border-color:#065a60}
+.cc-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#f4b942;color:#231600;font-weight:700;padding:12px 20px;border-radius:999px;border:0;cursor:pointer;font-size:1rem;font-family:inherit;min-height:48px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.cc-btn:hover{filter:brightness(1.04)}
+.cc-btn-secondario{background:#fff;color:#065a60;border:2px solid #065a60;box-shadow:none}
+.cc-btn-pericolo{background:#fff;color:#b3261e;border:2px solid #b3261e;box-shadow:none}
+.cc-btn-piccolo{min-height:44px;padding:8px 15px;font-size:.93rem}
+.cc-btn:disabled{opacity:.5;cursor:not-allowed}
+.cc-azioni{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.cc-sezione :focus-visible{outline:3px solid #f4b942;outline-offset:2px}
+
+/* --- Tabelle --- */
+.cc-tab-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:12px 0;border:1px solid #c9d9de;border-radius:14px}
+.cc-tab{width:100%;border-collapse:collapse;background:#fff;font-size:.96rem;min-width:560px}
+.cc-tab caption{text-align:left;font-weight:700;color:#06333d;padding:12px 14px 4px}
+.cc-tab th,.cc-tab td{border-top:1px solid #dbe4ef;padding:10px 12px;text-align:left;vertical-align:top}
+.cc-tab thead th{background:#eef4f6;color:#06333d;border-top:0}
+.cc-tab tbody th{color:#06333d;background:#f7fbfb}
+.cc-tab .cc-num{white-space:nowrap;font-weight:700}
+.cc-badge{display:inline-block;background:#d9efee;color:#05484d;font-weight:700;font-size:.76rem;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.05em;white-space:nowrap}
+.cc-badge-corallo{background:#fde8dd;color:#b03a0e}
+.cc-badge-ambra{background:#fff3d6;color:#8a5a00}
+.cc-badge-blu{background:#e3edf7;color:#0a4d8c}
+.cc-badge-rosso{background:#fdecea;color:#b3261e}
+.cc-badge-verde{background:#e6f4ea;color:#137333}
+
+/* --- Piano di studio --- */
+.cc-piano-sintesi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.cc-piano-stat{background:#eef6f5;border:1px solid #bcdcd8;border-radius:14px;padding:14px;text-align:center}
+.cc-piano-stat b{display:block;font-size:1.55rem;color:#065a60;line-height:1.15}
+.cc-piano-stat span{font-size:.88rem;color:#33505c}
+.cc-fase{font-weight:700;white-space:nowrap}
+.cc-fase-base{color:#065a60}.cc-fase-cons{color:#0a4d8c}.cc-fase-finale{color:#b03a0e}
+
+/* --- Analisi punti deboli: barre --- */
+.cc-barra-riga{display:grid;grid-template-columns:minmax(120px,1fr) 2fr auto;gap:12px;align-items:center;margin:10px 0}
+.cc-barra-nome{font-weight:700;color:#06333d;overflow-wrap:anywhere}
+.cc-barra{height:14px;background:#e8eef6;border-radius:99px;overflow:hidden}
+.cc-barra>i{display:block;height:100%;border-radius:99px;background:#065a60}
+.cc-barra>i.cc-barra-debole{background:#b3261e}
+.cc-barra>i.cc-barra-media{background:#d98a00}
+.cc-barra>i.cc-barra-forte{background:#137333}
+.cc-barra-val{font-weight:700;white-space:nowrap;font-size:.93rem}
+.cc-consigli{margin:10px 0;padding-left:22px}
+.cc-consigli li{margin:7px 0}
+
+/* --- Ripasso errori --- */
+.cc-errori-lista{list-style:none;margin:14px 0;padding:0;display:grid;gap:12px}
+.cc-errore{border:1px solid #c9d9de;border-left:6px solid #c2410c;border-radius:14px;padding:15px 17px;background:#fffdfb}
+.cc-errore-meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:7px}
+.cc-errore-domanda{font-weight:700;color:#06333d;margin:.3em 0}
+.cc-errore p{margin:.35em 0;overflow-wrap:anywhere}
+.cc-sbagliata{color:#b3261e}
+.cc-giusta{color:#137333;font-weight:700}
+.cc-flash{border:2px solid #0a4d8c;border-radius:16px;padding:18px;margin:14px 0;background:#f4f9fd}
+.cc-flash .cc-errore-domanda{font-size:1.08rem}
+.cc-dettagli{border:1px solid #c9d9de;border-radius:14px;padding:4px 18px;margin:14px 0;background:#fff}
+.cc-dettagli summary{cursor:pointer;font-weight:700;color:#06333d;padding:12px 0;min-height:44px}
+
+/* --- Glossario --- */
+.cc-glossario td[dir="rtl"]{text-align:right;font-size:1.05rem}
+.cc-termine-it{font-weight:700;color:#06333d}
+
+/* --- Percorso guidato --- */
+.cc-profili{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.cc-profilo{display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;background:#fff;border:2px solid #c9d9de;border-radius:16px;padding:16px;cursor:pointer;font-family:inherit;font-size:1rem;color:#102a33;min-height:48px}
+.cc-profilo:hover{border-color:#065a60}
+.cc-profilo[aria-pressed="true"]{border-color:#065a60;background:#eef6f5;box-shadow:0 0 0 2px #065a60 inset}
+.cc-profilo-titolo{font-weight:800;color:#06333d;display:flex;align-items:center;gap:9px}
+.cc-profilo-titolo svg{width:1.25em;height:1.25em;flex:0 0 auto}
+.cc-profilo-desc{font-size:.93rem;color:#33505c}
+.cc-passi{counter-reset:cc-passo;list-style:none;margin:14px 0;padding:0;display:grid;gap:11px}
+.cc-passo{counter-increment:cc-passo;position:relative;background:#f7fbfb;border:1px solid #c9d9de;border-radius:14px;padding:14px 16px 14px 62px}
+.cc-passo::before{content:counter(cc-passo);position:absolute;left:14px;top:14px;width:34px;height:34px;border-radius:50%;background:#065a60;color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center}
+.cc-passo strong{color:#06333d}
+.cc-passo p{margin:.3em 0}
+
+/* --- Avviso temporaneo (nuovo errore salvato) --- */
+.cc-toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;max-width:min(92vw,480px);background:#06333d;color:#fff;border-radius:14px;padding:13px 18px;box-shadow:0 12px 32px rgba(0,0,0,.3);display:flex;gap:12px;align-items:center;font-size:.95rem}
+.cc-toast a{color:#ffd97a;font-weight:700;white-space:nowrap}
+.cc-toast button{background:transparent;border:0;color:#fff;font-size:1.15rem;cursor:pointer;min-width:44px;min-height:44px;padding:0}
+
+/* --- Mobile --- */
+@media(max-width:820px){
+  .cc-sezione,.cc-card{scroll-margin-top:112px}
+  .cc-card{padding:18px 15px}
+  .cc-form{flex-direction:column;align-items:stretch}
+  .cc-campo{flex:1 1 auto}
+  .cc-azioni .cc-btn{flex:1 1 100%}
+  .cc-barra-riga{grid-template-columns:1fr auto}
+  .cc-barra{grid-column:1/-1;order:3}
+  .cc-passo{padding-left:56px}
+  .cc-tab{min-width:520px}
+}
+@media(prefers-reduced-motion:reduce){
+  .cc-sezione *{transition:none!important;animation:none!important}
+}
+
+/* ============================================================
+   Stampa dedicata del piano di studio.
+   strumenti-unici.js aggiunge la classe cc-stampa-piano al
+   <body> prima di window.print() e la rimuove dopo: in stampa
+   resta visibile solo il piano generato, pulito e leggibile.
+   ============================================================ */
+@media print{
+  body.cc-stampa-piano>*:not(main){display:none!important}
+  body.cc-stampa-piano main>*:not(#strumenti-unici){display:none!important}
+  body.cc-stampa-piano #strumenti-unici>*:not(.cc-grid){display:none!important}
+  body.cc-stampa-piano .cc-grid>*:not(#cc-piano){display:none!important}
+  body.cc-stampa-piano #cc-piano>*:not(.cc-piano-stampabile){display:none!important}
+  body.cc-stampa-piano .cc-azioni{display:none!important}
+  body.cc-stampa-piano{background:#fff}
+  body.cc-stampa-piano main{max-width:none;padding:0}
+  body.cc-stampa-piano #strumenti-unici{padding:0}
+  body.cc-stampa-piano #cc-piano{border:0;box-shadow:none;padding:0}
+  body.cc-stampa-piano .cc-tab-wrap{overflow:visible;border:0;border-radius:0}
+  body.cc-stampa-piano .cc-tab{min-width:0;font-size:10.5pt}
+  body.cc-stampa-piano .cc-tab th,body.cc-stampa-piano .cc-tab td{border:1px solid #999;padding:6px 8px}
+  body.cc-stampa-piano .cc-tab thead{display:table-header-group}
+  body.cc-stampa-piano .cc-tab tr{page-break-inside:avoid}
+  body.cc-stampa-piano .cc-piano-stat{border:1px solid #999;background:#fff}
+  body.cc-stampa-piano a{color:#000;text-decoration:none}
+  .cc-toast{display:none!important}
+}
