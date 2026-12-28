@@ -317,3 +317,11 @@ html[dir="rtl"] .storia-form label,html[dir="rtl"] .storia-tema{text-align:right
 /* ConcorsoCare icon 20261227-icon1 */
 .logo-icon{width:40px;height:40px;flex:0 0 40px;border-radius:22%;object-fit:cover;display:block}
 @media(max-width:640px){.logo-icon{width:36px;height:36px;flex-basis:36px}}
+
+/* Consenso analytics anteprima */
+#cc-cookie-banner{position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:680px;margin:auto;background:#fff;color:#123;border:2px solid #065a60;border-radius:16px;padding:14px;box-shadow:0 10px 35px rgba(0,0,0,.25);font-size:15px}
+#cc-cookie-banner p{margin:6px 0 0;line-height:1.4}.cc-cookie-azioni{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.cc-cookie-azioni button{min-height:44px;padding:10px 14px;border-radius:999px;border:2px solid #065a60;background:#fff;color:#065a60;font-weight:700;cursor:pointer}
+.cc-cookie-azioni #cc-cookie-accetta{background:#065a60;color:#fff}.cc-cookie-azioni a{padding:10px 4px}
+#cc-cookie-gestisci{position:fixed;left:10px;bottom:10px;z-index:9998;min-height:36px;padding:7px 10px;border-radius:999px;border:1px solid #065a60;background:#fff;color:#065a60;font-size:12px;cursor:pointer}
+@media(max-width:560px){#cc-cookie-banner{left:8px;right:8px;bottom:8px;padding:12px}.cc-cookie-azioni button{flex:1}}
