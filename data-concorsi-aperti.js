@@ -1,4 +1,4 @@
-// Concorsi aperti verificati il 27 dicembre 2026 su inPA/Gazzetta/siti enti. Aggiornare settimanalmente: rimuovere scaduti, aggiungere nuovi, riverificare proroghe.
+// Concorsi aperti verificati il 28 dicembre 2026 su inPA/Gazzetta/siti enti. Aggiornare settimanalmente: rimuovere scaduti, aggiungere nuovi, riverificare proroghe.
 window.CONCORSI_APERTI=[
  {
   "ente": "Ipab di Vicenza",
@@ -335,5 +335,17 @@ window.CONCORSI_APERTI=[
   "note": "OSS esperto, tempo pieno indeterminato",
   "fonte": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=9c3bf5794f744cefa0bcc499bafc7ee0",
   "verificato": "2026-12-27"
+  },
+ {
+  "ente": "ASP Carlo Sartori",
+  "citta": "San Polo d’Enza (RE)",
+  "posti": 2,
+  "profilo": "Infermieri",
+  "categoria": "B",
+  "scadenza": "2027-01-26",
+  "ora": "18:00",
+  "note": "Tempo pieno indeterminato",
+  "fonte": "https://www.inpa.gov.it/bandi-e-avvisi/dettaglio-bando-avviso/?concorso_id=66f1244da0a14c1ea6dcd8a3cba1fd0a",
+  "verificato": "2026-12-28"
  }
 ];
